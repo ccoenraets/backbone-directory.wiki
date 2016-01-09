@@ -8,5 +8,5 @@ Backbone.js is a 4KB library that, "that provides just the core concepts of mode
 
 It uses mySQL Database.
 
-## [Backbone Course](http://javascripttrainingcourses.com/JS/BackboneJS-Training)
+## [Backbone.js Course](http://javascripttrainingcourses.com/JS/BackboneJS-Training)
 
